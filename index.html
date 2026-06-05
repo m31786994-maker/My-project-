@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>login form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <h1>My website project</h1>
+      <h3>Well Come to this page</h3>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#Login" class="tyr">login</a></li>
+      </ul>
+    </nav>
+  </header>
+  <aside id="" >
+<!-- ከፎርሙ ውስጥ ያለውን ይህን ይቀይሩ -->
+<form action="process.php" method="POST" class="modal-overlay" id="Login">
+  <div class="cont">
+    <h1>Registration Form</h1>
+    
+    <label for="fullname">Full Name:</label>
+    <input type="text" name="fullname" placeholder="Please Enter your name" required>
+    
+    <label for="age">Age:</label>
+    <input type="number" name="age" min="18" max="40" required>
+    
+    <label for="email">Email:</label>
+    <input type="email" name="email" placeholder="Please Enter your email" required>
+    
+    <label for="department">Department:</label>
+    <select name="department" required>
+      <option value="IT">Information Technology</option>
+      <option value="CS">Computer Science</option>
+      <option value="IS">Information System</option>
+      <option value="BIO">Biology</option>
+    </select>
+    
+    <button type="submit" name="submit">Register</button>
+  </div>
+</form>
+  </aside>
+</body>
+</html>
